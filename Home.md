@@ -1,4 +1,4 @@
-# How do we organize documentation
+# How the documentation is organized
 
 Welcome to the bootstrapit wiki!
 Good documentation helps with learning new tools faster. Thats why we are creating a well structured documentation for bootstrapit.
