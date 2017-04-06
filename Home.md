@@ -19,3 +19,8 @@ Are you new to bootstrapit? This is the place to start your journey.
 * **Installation**
 * **Recommended Tutorials:**
 * **Advanced Tutorials:**
+
+***
+# Statistics
+
+Looking for statistical theory which backs you up? Start looking at following places.
