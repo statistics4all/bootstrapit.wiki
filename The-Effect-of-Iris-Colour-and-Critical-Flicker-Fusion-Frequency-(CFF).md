@@ -4,9 +4,15 @@ The CFF is basically the highest frequency an eye can perceive the flickering in
 # Hypothesis
 Our hypothesis is that the mean CFF of the population of people with brown, blue and green eyes varies.
 
-# Bootstrap Dataset
-Simply call Bootstrapit using the file path, which is in our case "_flicker.xlsx_" and set the number of [resamples](https://github.com/statistics4all/bootstrapit/wiki/Resampling). 
+# Zhu Li, Do The Thing!
+## Bootstrap Dataset
+Simply call Bootstrapit using the file path, which is in our case "_flicker.xlsx_" and set the number of [resamples](https://github.com/statistics4all/bootstrapit/wiki/Resampling). Calling Boostrapit simply takes your data and [resamples](https://github.com/statistics4all/bootstrapit/wiki/Resampling) it in our case _10000_ times. Shortly explained, it is drawing randomly values from the dataset with replacement. We basically repeated our experiment with 19 people _10000_ times.
 
 ```python
 analysis_1 = Bootstrapit( 'flicker.xlsx', number_of_resamples = 10000 )
 ```
+## Get Mean
+
+```python
+mean  = analysis_1.get_bootstrapped_mean()
+````
