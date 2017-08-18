@@ -8,5 +8,5 @@ Our hypothesis is that the mean CFF of the population of people with brown, blue
 Simply call Bootstrapit using the file path, which is in our case "_flicker.xlsx_" and set the number of [resamples](https://github.com/statistics4all/bootstrapit/wiki/Resampling). 
 
 ```python
-analysis_1 = Bootstrapit('flicker.xlsx', number_of_resamples = 10000 )
+analysis_1 = Bootstrapit( 'flicker.xlsx', number_of_resamples = 10000 )
 ```
