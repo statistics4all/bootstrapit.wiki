@@ -11,8 +11,9 @@ Simply call Bootstrapit using the file path, which is in our case "_flicker.xlsx
 ```python
 analysis_1 = Bootstrapit( 'flicker.xlsx', number_of_resamples = 10000 )
 ```
-## Get Mean
+## Get Means and Plot Barchart
 
 ```python
 mean  = analysis_1.get_bootstrapped_mean()
 ````
+
