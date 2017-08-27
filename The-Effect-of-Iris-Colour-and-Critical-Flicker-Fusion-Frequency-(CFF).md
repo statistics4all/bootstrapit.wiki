@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 The CFF is basically the highest frequency an eye can perceive the flickering in a flickering light and not seeing it continuously. You can get the example dataset from http://www.statsci.org/data/general/flicker.html compares the CFF's from the human eye colours brown, blue and green. The example dataset was recorded with 19 subjects.
 
 # Hypothesis
@@ -16,4 +16,8 @@ analysis_1 = Bootstrapit( 'flicker.xlsx', number_of_resamples = 10000 )
 ```python
 mean  = analysis_1.get_bootstrapped_mean()
 ````
+```python
+plot_barchart(mean, title = 'mean'  , xlabel = 'eye colour', ylabel = 'CFF (cycles/s)' )
+````
+
 
