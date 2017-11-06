@@ -14,10 +14,13 @@ analysis_1 = Bootstrapit( 'flicker.xlsx', number_of_resamples = 10000 )
 ## Get Mean and Plot Barchart
 
 ```python
-mean  = analysis_1.get_bootstrapped_mean()
+mean  = analysis_1.mean()
 ````
 ```python
 plot_barchart(mean, title = 'mean'  , xlabel = 'eye colour', ylabel = 'CFF (cycles/s)' )
 ````
-
+## Export Results to Excel File (XLSX)
+```python
+analysis_1.export(mean, filename = "bootstrapit_results_mean.xlsx")
+```
 
