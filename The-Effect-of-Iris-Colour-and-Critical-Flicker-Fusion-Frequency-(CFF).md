@@ -17,7 +17,7 @@ analysis_1 = Bootstrapit( 'flicker.xlsx', number_of_resamples = 10000 )
 mean  = analysis_1.mean()
 ````
 ```python
-plot_barchart(mean, title = 'mean'  , xlabel = 'eye colour', ylabel = 'CFF (cycles/s)' )
+analysis_1.barchart(mean, title = 'mean'  , xlabel = 'eye colour', ylabel = 'CFF (cycles/s)' )
 ````
 ## Export Results to Excel File (xlsx)
 ```python
