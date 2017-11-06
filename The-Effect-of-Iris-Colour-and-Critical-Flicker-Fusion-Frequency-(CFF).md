@@ -19,7 +19,7 @@ mean  = analysis_1.mean()
 ```python
 plot_barchart(mean, title = 'mean'  , xlabel = 'eye colour', ylabel = 'CFF (cycles/s)' )
 ````
-## Export Results to Excel File (XLSX)
+## Export Results to Excel File (xlsx)
 ```python
 analysis_1.export(mean, filename = "bootstrapit_results_mean.xlsx")
 ```
