@@ -17,12 +17,17 @@ analysis_1 = Bootstrapit( 'flicker.xlsx', number_of_resamples = 10000 )
 mean  = analysis_1.mean()
 ````
 ```python
+#set-up barchart
 figure = plt.figure(1, facecolor='white')
 plot = analysis_1.barchart(mean)
 
 #add labels
 analysis_1.set_axis_label(plot, title = 'mean', xlabel = 'eye colour', ylabel = 'CFF (cycles/s)')
+
+#scales the plot that everything fits in it
 plt.tight_layout()
+
+#plot barchart
 plt.show()
 
 ````
